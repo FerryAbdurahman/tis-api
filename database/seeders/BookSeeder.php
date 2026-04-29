@@ -15,10 +15,10 @@ class BookSeeder extends Seeder
     {
         DB::table('books')->insert([
             [
-                    'title' => 'Clean Code',
-                    'author' => 'Robert C. Martin',
-                    'year' => 2008,
-                    'description' => 'Software engineering best practice'
+                'title' => 'Clean Code',
+                'author' => 'Robert C. Martin',
+                'year' => 2008,
+                'description' => 'Software engineering best practice'
             ],
             [
                 'title' => 'The Pragmatic Programmer',

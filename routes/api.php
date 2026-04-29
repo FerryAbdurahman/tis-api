@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\PublicPostController;
 use App\Http\Controllers\BookController;
 use Illuminate\Support\Facades\Route;
 
@@ -14,3 +15,4 @@ Route::prefix('books')->group(function() {
 Route::get('/filterByParam/{author}/{year}', [BookController::class, 'filterBooksByParam']);
 Route::get('/filterByQuery', [BookController::class, 'filterBooksByQuery']);
 Route::get('/filterByParam/{author}/{year}', [BookController::class, 'filterBooksByParam'])->middleware('validate.year');
+Route::get('/public-posts', [PublicPostController::class, 'getAllPosts']);
